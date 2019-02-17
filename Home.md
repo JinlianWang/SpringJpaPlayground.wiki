@@ -3,3 +3,5 @@ Welcome to the SpringJpaPlayground wiki!
 
 ## References
 * [10 Minute Tutorial on Cucumber](https://docs.cucumber.io/guides/10-minute-tutorial/)
+* [Spring Boot: Configuring Properties](https://stackabuse.com/spring-boot-configuring-properties/) One of the best/most complete tutorial on spring boot properties. In particular, it talks about how to use cloud config for central configuration management and how to allow to update configuration without the need to redeploy the artifact. It is also great to see that it talks about how each properties file override each other, very concise and accurate. 
+* [Spring Boot Actuator: Health check, Auditing, Metrics gathering and Monitoring](https://www.callicoder.com/spring-boot-actuator/) Awesome article on a full list of endpoint exposed by Spring Boot Actuator, in particular, how to secure these endpoints through spring boot security and expose only some of them. 
